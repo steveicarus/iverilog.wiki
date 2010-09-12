@@ -1,1 +1,1 @@
-This is the iverilog Mirror wiki! The Icarus Verilog wiki is at <http://iverilog.wikia.com>.
+This is the iverilog Mirror wiki! The Icarus Verilog wiki is at "http://iverilog.wikia.com":http://iverilog.wikia.com.
