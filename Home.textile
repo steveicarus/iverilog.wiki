@@ -1,3 +1,3 @@
 This is the iverilog GIT repository. The Icarus Verilog wiki is at "http://iverilog.wikia.com":http://iverilog.wikia.com.
 
-There are interesting development statistics available here at "https://www.ohloh.net/p/iverilog":https://www.ohloh.net/p/iverilog.
+There are interesting development statistics available here at "http://www.ohloh.net/p/iverilog":http://www.ohloh.net/p/iverilog.
