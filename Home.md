@@ -1,6 +1,6 @@
 This is the iverilog GIT repository.
 
-If you are looking for the main Icarus Verilog documentation, look here: "https://steveicarus.github.io/iverilog/":https://steveicarus.github.io/iverilog/
+If you are looking for the main Icarus Verilog documentation, look here: [https://steveicarus.github.io/iverilog/](https://steveicarus.github.io/iverilog/)
 
 # Version Branches
 
