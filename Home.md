@@ -29,5 +29,5 @@ This is the branch for the stable v11 release.
 
 ## v10-branch
 
-This is the branch for gthe stable v10 release.
+This is the branch for the stable v10 release.
 V10 is now obsolete. You should be using V11 if you need a stable version.
